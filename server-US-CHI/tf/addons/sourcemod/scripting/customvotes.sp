@@ -5,7 +5,7 @@
 #include <morecolors>
 
 // ====[ DEFINES ]=============================================================
-#define PLUGIN_NAME "Custom Votes"
+#define PLUGIN_NAME "Custom Votes Redux Fixed"
 #define PLUGIN_VERSION "1.9"
 #define MAX_VOTE_TYPES 32
 #define MAX_VOTE_MAPS 128
@@ -167,7 +167,7 @@ public OnClientConnected(iTarget)
 				GetArrayString(g_hArrayVotePlayerIP[iVoter][iVote], iIP, strSavedIP, sizeof(strSavedIP));
 				if(StrEqual(strSavedIP, strClientIP))
 				{
-					g_bVoteForTarget[iVoter][iTarget] = true;
+					g_bVoteForTarget[iVoter][iVote][iTarget] = true;
 					break;
 				}
 			}
@@ -196,7 +196,7 @@ public OnClientAuthorized(iTarget, const String:strTargetSteamId[])
 				GetArrayString(g_hArrayVotePlayerSteamID[iVoter][iVote], iSteamId, strClientAuth, sizeof(strClientAuth));
 				if(StrEqual(strTargetSteamId, strClientAuth))
 				{
-					g_bVoteForTarget[iVoter][iTarget] = true;
+					g_bVoteForTarget[iVoter][iVote][iTarget] = true;
 					break;
 				}
 			}
@@ -1172,6 +1172,7 @@ public MenuHandler_ListVote(Handle:hMenu, MenuAction:iAction, iVoter, iParam2)
 		}
 
 		new iOption = StringToInt(strBuffer);
+		g_iVoteLast[iVoter][iVote] = GetTime();
 		if(g_bVoteCallVote[iVote])
 		{
 			Vote_List(iVote, iVoter, iOption);
@@ -1210,7 +1211,6 @@ public MenuHandler_ListVote(Handle:hMenu, MenuAction:iAction, iVoter, iParam2)
 			CPrintToChatAll("%s", strNotification);
 		}
 
-		g_iVoteLast[iVoter][iVote] = GetTime();
 		CheckVotesForOption(iVote, iOption);
 		Menu_ChooseVote(iVoter);
 	}
