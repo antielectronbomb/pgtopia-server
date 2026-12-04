@@ -6,15 +6,33 @@
 // plr_hightower_event
 // sd_doomsday_event
 
+// XMAS MAPS
+ctf_snowfall_final
+pd_snowville_event
+pl_wutville_event
+pl_chilly
+ctf_doublecross_snowy
+pl_coal_event
+cp_gravelpit_snowy
+pl_frostcliff
+cp_frostwatch
+cp_carrier
+pd_galleria
+koth_krampus
+// ctf_turbine_winter
+plr_cutter
+plr_matterhorn
+pd_nutcracker
+
 // VANILLA & FASTDL MAPS
 arena_badlands
 arena_barn_v2
 arena_byre
-arena_coavel
-arena_goldtooth_rc4
-arena_granary
-arena_lumberyard
-arena_nucleus
+// arena_coavel
+// arena_goldtooth_rc4
+// arena_granary
+// arena_lumberyard
+// arena_nucleus
 arena_offblast_final
 arena_ravine
 arena_sawmill
@@ -23,10 +41,9 @@ arena_well
 cp_5gorge
 cp_badlands
 cp_brew
-cp_degrootkeep
-// cp_degrootkeep_rats
 cp_dustbowl
-cp_egypt
+cp_coldfront
+cp_egypt_final
 cp_fastlane
 cp_foundry
 cp_freaky_fair
@@ -47,8 +64,8 @@ cp_vanguard
 cp_well
 cp_yukon_final
 ctf_barn_fix4
-//ctf_convoy_v2
-ctf_convoy_v4
+// ctf_convoy_v2
+// ctf_convoy_v4
 ctf_doublecross
 ctf_haarp
 ctf_landfall
@@ -60,7 +77,7 @@ koth_cascade
 koth_graphite_a14
 koth_harvest_final
 koth_highpass
-koth_hills
+// koth_hills (BSP not installed on either server)
 koth_king
 koth_lakeside_final
 koth_lazarus
@@ -74,30 +91,30 @@ pl_badwater
 pl_barnblitz
 pl_borneo
 pl_cactuscanyon
-pl_cactuscanyon_rev07a
+// pl_cactuscanyon_rev07a (BSP not installed on either server)
 pl_frontier_final
 pl_goldrush
-pl_hoodoo
+pl_hoodoo_final
 pl_pier
 pl_ranch_b5
 pl_snowycoast
 pl_swiftwater_final1
 pl_thundermountain
 pl_upward
+pl_wutville
 tc_hydro
 wacky_races_v2
 
 // WORKSHOP MAPS
 workshop/cp_balloon_race_v11.ugc3321998709
 // workshop/cp_caribbean_b4.ugc2868099268
-// workshop/cp_crackhouse_v2.ugc3570603940
+workshop/cp_crackhouse_v2.ugc3570603940
 // workshop/cp_kyuko_b2b.ugc3726377415
-workshop/cp_turbine_a1.ugc3559794241
-// workshop/cp_universe.ugc3366974548
+// workshop/cp_turbine_a1.ugc3559794241
 workshop/cp_wafflehouse_g_a2.ugc2873957684
 // workshop/ctf_free2fort.ugc1090010928
 workshop/ctf_badlands.ugc3593576429
-// workshop/ctf_vikings_final.ugc454919847
+// workshop/ctf_vikings_final.ugc454919847 (unavailable on Steam; use local Vikings BSP)
 workshop/garbage_day.ugc2718239516
 workshop/koth_americana_rc1a.ugc2864231357
 workshop/koth_arctic_b8.ugc460499484
@@ -110,3 +127,10 @@ workshop/pl_calamity_final1a.ugc2837808768
 workshop/pl_longboy_b12.ugc3003418517
 workshop/pl_pit.ugc2845236851
 workshop/plr_steelway.ugc3326577450
+
+// MEDIEVAL MODE MAPS
+cp_degrootkeep
+cp_burghausen
+// cp_degrootkeep_rats
+// workshop/cp_universe.ugc3366974548
+// ctf_vikings_final_nonsteam
