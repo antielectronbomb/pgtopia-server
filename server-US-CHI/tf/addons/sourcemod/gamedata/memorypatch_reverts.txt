@@ -9,18 +9,12 @@
 				"library"   "server"
 				"linux"     "@_ZN13CTFWeaponBase20ApplyOnHitAttributesEP11CBaseEntityP9CTFPlayerRK15CTakeDamageInfo"
 				"windows"   "\x55\x8B\xEC\x81\xEC\x10\x01\x00\x00\x53\x56\x57\x8B\x7D\x2A\x8B\xF1"
-			}		
+			}
 			"CTFProjectile_BallOfFire::Burn"
 			{
 				"library" "server"
 				"windows" "\x53\x8B\xDC\x83\xEC\x08\x83\xE4\xF0\x83\xC4\x04\x55\x8B\x6B\x2A\x89\x6C\x24\x2A\x8B\xEC\x81\xEC\x48\x02\x00\x00\x56\x57\x8B\xF9\x8B\x8F"
 				"linux"   "@_ZN24CTFProjectile_BallOfFire4BurnEP11CBaseEntity"
-			}
-			"CTFGameRules::PlayerMayCapturePoint"
-			{
-				"library" "server"
-				"windows" "\x55\x8B\xEC\x53\x56\x57\x8B\x7D\x2A\x8B\xD9\x85\xFF\x74\x2A\x8B\x07\x8B\xCF\x8B\x80"
-				"linux"	"@_ZN12CTFGameRules21PlayerMayCapturePointEP11CBasePlayeriPci"
 			}
 			// dropped weapon
 			"CTFPlayer::DropAmmoPack"
@@ -35,12 +29,6 @@
 				"linux"   "@_ZN11CTFAmmoPack15MakeHolidayPackEv"
 				// this is weird, blame makesig.idc for this
 				"windows" "\x57\x8B\xF9\x8B\x0D\x2A\x2A\x2A\x2A\xE8\x2A\x2A\x2A\x2A\x84\xC0\x0F\x85\x2A\x2A\x2A\x2A"
-			}
-			"CTFSniperRifle::CanFireCriticalShot" // search for sniper_crit_no_scope and scroll down a bit until you find 0.2
-			{
-				"library" "server"
-				"windows" "\x55\x8B\xEC\x53\x57\xFF\x75\x2A\x8B\xF9\xFF\x75"
-				"linux"	  "@_ZN14CTFSniperRifle19CanFireCriticalShotEbP11CBaseEntity"
 			}
 			"CTFFlameManager::GetFlameDamageScale"
 			{
@@ -108,9 +96,9 @@
 				"signature"     "CTFWeaponBase::ApplyOnHitAttributes"
 				"linux"
 				{
-					"offset"    "4361"
-					"verify"    "\xF3\x0F\x10\x05\x2A\x2A\x2A\x2A" // movss xmm0, ds:dword_11A3888 (0.6 in dword_11A3888)
-					"patch"     "\xF3\x0F\x10\x05\x00\x00\x00\x00" // movss xmm0, 0 (retrieve from plugin)
+					"offset"    "5398"
+					"verify"    "\xF3\x0F\x10\x86\x2A\x2A\x2A\x2A" // movss xmm0, [esi-XXXXXXXX] (0.6f, PIC-relative)
+					"patch"     "\xF3\x0F\x10\x05\x00\x00\x00\x00" // movss xmm0, [0] (retrieve from plugin)
 				}
 				"windows"
 				{
@@ -119,12 +107,6 @@
 					"patch"     "\xF3\x0F\x59\x05\x00\x00\x00\x00" // mulss xmm0, 0 (retrieve from plugin)
 				}
 			}
-
-			// ╔══════════════════════════════════════════════╗
-			// ║                   Soldier                    ║
-			// ╚══════════════════════════════════════════════╝
-
-			// No patches for Soldier at the moment.
 
 			// ╔══════════════════════════════════════════════╗
 			// ║                    Pyro                      ║
@@ -139,9 +121,9 @@
 				"signature" "CTFProjectile_BallOfFire::Burn"
 				"linux"
 				{
-					"offset"    "2473"
-					"verify"    "\x83\xEC\x08\x6A\x16" // Oct12: existing default branch InCond(22) setup
-					"patch"     "\xE9\xBD\x09\x00\x00" // Route validated default path to existing conditional bonus block
+					"offset"    "2566"
+					"verify"    "\x83\xEC\x08\x6A\x16" // existing default branch InCond(22) setup
+					"patch"     "\xE9\x20\x0A\x00\x00" // Route validated default path to existing conditional bonus block
 
 				}
 				"windows"
@@ -154,16 +136,15 @@
 
 			// ================================================
 			//  Revert flamethrower damage and mechanics to Pre-Bluemoon/Jungle Inferno.
- 
+
 			"CTFFlameManager::GetFlameDamageScale_SkipDensityClampingFlameDamage"
 			{
 				"signature" "CTFFlameManager::GetFlameDamageScale"
 				"linux"
 				{
-					"offset"    "239"
-					"verify" "\x0F\x84\x2A\x2A\x2A\x2A"
-					"patch"  "\xE9\x93\x00\x00\x00\x90" // JMP 147 bytes forward, NOP
- 
+					"offset"    "251"
+					"verify" "\x0F\x84\x8F\x00\x00\x00"
+					"patch"  "\xE9\x90\x00\x00\x00\x90" // JMP 144 bytes forward, NOP
 				}
 				"windows"
 				{
@@ -172,16 +153,16 @@
 					"patch"  "\xE9\x88\x00\x00\x00\x90" // JMP 136 bytes forward, NOP
 				}
 			}
- 
+
 			"CTFFlameManager::OnCollide_SkipDensityClampingFlameDamage"
 			{
 				"signature" "CTFFlameManager::OnCollide"
 				"linux"
 				{
-					"offset"    "254"
-					"verify"    "\x74\x2A"
+					"offset"    "295"
+					"verify"    "\x74\x5A"
 					"patch"     "\xEB\x5A" // JMP SHORT +0x5A, jump 90 bytes forward from the instruction following it
- 
+
 				}
 				"windows"
 				{
@@ -200,7 +181,7 @@
 			// ================================================
 			//  Iron Bomber - Pre-July 7, 2022 patch
 			//  Reverts Iron Bomber hitbox back when it used to have a bigger hitbox
-			//	Normal pipe grenade hitbox size is 4x4x4. 
+			//	Normal pipe grenade hitbox size is 4x4x4.
 			//	Pre-patch Iron Bomber pipe size was 8.75 x 8.75 x 7.71424 according to https://github.com/ldesgoui/tf2-comp-fixes
 			//	This prevents the UTIL_SetSize function from being called. UTIL_SetSize is what adjusts the hitbox back to 4x4x4.
 			//	Function can be found via the DevMsg "Fire bomb at %f %f %f\n" string in a decompiler.
@@ -210,8 +191,8 @@
 				"signature"	"CTFWeaponBaseGun::FirePipeBomb"
 				"linux"
 				{
-					"offset"	"2092"
-					"verify"	"\xE8\x2A\x2A\x2A\x2A" // CALL, x2A wildcard 4x
+					"offset"	"2152"
+					"verify"	"\xE8\x2A\x2A\x2A\x2A" // CALL UTIL_SetSize
 					"patch"		"\x90\x90\x90\x90\x90" // NOP 5x
 				}
 				"windows"
@@ -258,8 +239,8 @@
 				"signature"	"CTFPlayer::TeamFortress_CalculateMaxSpeed"
 				"linux"
 				{
-					"offset"	"1957"
-					"verify"	"\xf3\x0f\x59\x05\x2a\x2a\x2a\x2a" // mulss xmm0, dword ptr [float_xxxxxxxx] ; original should point to 1.35
+					"offset"	"1985"
+					"verify"	"\xf3\x0f\x59\x86\x2a\x2a\x2a\x2a" // mulss xmm0, dword ptr [esi-XXXXXXXX] ; original should point to 1.35
 					"patch"		"\xf3\x0f\x59\x05\x00\x00\x00\x00" // mulss xmm0, dword ptr [0] ; retrieve from plugin
 				}
 				"windows"
@@ -274,8 +255,8 @@
 				"signature"	"CTFPlayer::TeamFortress_CalculateMaxSpeed"
 				"linux"
 				{
-					"offset"	"1949"
-					"verify"	"\xf3\x0f\x59\x0d\x2a\x2a\x2a\x2a" // mulss xmm1, dword ptr [float_xxxxxxxx] ; original should point to 1.3
+					"offset"	"1993"
+					"verify"	"\xf3\x0f\x59\x8e\x2a\x2a\x2a\x2a" // mulss xmm1, dword ptr [esi-XXXXXXXX] ; original should point to 1.3
 					"patch"		"\xf3\x0f\x59\x0d\x00\x00\x00\x00" // mulss xmm1, dword ptr [0] ; retrieve from plugin
 				}
 				"windows"
@@ -300,8 +281,8 @@
 				"signature" "CObjectSentrygun::Fire"
 				"linux"
 				{
-					"offset"	"1450"
-					"verify"	"\xf3\x0f\x10\x05\x2a\x2a\x2a\x2a" // movss xmm0, [dat_xxxxxxxx]
+					"offset"	"1526"
+					"verify"	"\xf3\x0f\x10\x87\x2a\x2a\x2a\x2a" // movss xmm0, [esi-XXXXXXXX] (0.02618f, PIC-relative)
 					"patch"		"\xf3\x0f\x10\x05\x00\x00\x00\x00" // movss xmm0, [0] (retrieve from plugin)
 				}
 			}
@@ -341,50 +322,13 @@
 			// ║                    Medic                     ║
 			// ╚══════════════════════════════════════════════╝
 
-			// ================================================
-			//  Quick-Fix ubercharge does not allow
-			//  point capture, removal.
-			
-
-			"CTFGameRules::PlayerMayCapturePoint_QuickFixUberCanCapturePoint"
-			{
-				"signature" "CTFGameRules::PlayerMayCapturePoint"
-				"linux"
-				{
-					"offset"    "264"
-					"verify"    "\x83\xEC\x08\x6A\x1C\x57\xE8\x2A\x2A\x2A\x2A\x83\xC4\x10\x84\xC0\x0F\x85\x2A\x2A\x2A\x2A" // Read readme-memorypatches.md for details
-					"patch"     "\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90\x90" // NOP the entire thing.
-				}
-				"windows"
-				{
-					"offset"    "92"
-					"verify"    "\x6A\x1C\x8B\xCE\xE8\x2A\x2A\x2A\x2A" // PUSH 0x1C; MOV ECX, ESI; CALL [offset]
-					"patch"     "\xB0\x00\x90\x90\x90\x90\x90\x90\x90" // MOV AL, 0; NOP x8 — force return false
-				}
-			}
+			// No patches for Medic at the moment.
 
 			// ╔══════════════════════════════════════════════╗
 			// ║                   Sniper                     ║
 			// ╚══════════════════════════════════════════════╝
 			
-			// ================================================
-			//	Pre-February 14, 2008 Sniper Rifles Quickscope (no 200 ms quickscope delay)
-			"CTFSniperRifle::CanFireCriticalShot_SniperNo200msQuickscopeDelay"
-			{
-				"signature" "CTFSniperRifle::CanFireCriticalShot"
-				"windows"
-				{
-					"offset"	"231"
-					"verify"	"\x77\x2A"	// JA
-					"patch"		"\x90\x90"	// NOP 2x
-				}
-				"linux"
-				{
-					"offset"	"354"
-					"verify"	"\x76\x8A"	// JBE (-118)
-					"patch"		"\xEB\x8A"	// JMP (-118)
-				}
-			}
+			// No patches for Sniper at the moment.
 
 			// ╔══════════════════════════════════════════════╗
 			// ║                     Spy                      ║
@@ -432,7 +376,7 @@
 			// ╔══════════════════════════════════════════════╗
 			// ║                    Misc                      ║
 			// ╚══════════════════════════════════════════════╝
-		
+
 			// Dropped weapon revert
 			// Push pszWorldModel instead of "models/items/ammopack_medium.mdl" on the
 			// parameter stack when calling CTFAmmoPack::Create
@@ -448,9 +392,9 @@
 				"linux"
 				{
 					// edi will have the pointer to our string
-					"offset"	"506"
-					"verify"	"\x68\x2A\x2A\x2A\x2A"
-					"patch"		"\x90\x90\x90\x90\x57"
+					"offset"	"532"
+					"verify"	"\x8D\x83\x2A\x2A\x2A\x2A\x50"
+					"patch"		"\x90\x90\x90\x90\x90\x90\x57"
 				}
 				"windows"
 				{
