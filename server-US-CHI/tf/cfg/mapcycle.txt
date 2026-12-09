@@ -6,6 +6,13 @@
 // plr_hightower_event
 // sd_doomsday_event
 
+// XMAS 2026 MAPS
+cp_outpost
+pl_permafrost
+pl_sawtooth
+koth_fjord
+koth_databank_snowy
+
 // XMAS MAPS
 ctf_snowfall_final
 pd_snowville_event
@@ -106,6 +113,7 @@ tc_hydro
 wacky_races_v2
 
 // WORKSHOP MAPS
+workshop/cp_albany_b7.ugc3467615627
 workshop/cp_balloon_race_v11.ugc3321998709
 // workshop/cp_caribbean_b4.ugc2868099268
 workshop/cp_crackhouse_v2.ugc3570603940
@@ -123,6 +131,7 @@ workshop/koth_lighthouse_rc6.ugc459329857
 workshop/koth_lowas_b3.ugc721145233
 workshop/koth_namicott_rc4.ugc455626091
 // workshop/koth_shipment_v3.ugc3777265299
+workshop/koth_stoneblast_rc3.ugc2090471903
 workshop/pl_calamity_final1a.ugc2837808768
 workshop/pl_longboy_b12.ugc3003418517
 workshop/pl_pit.ugc2845236851
