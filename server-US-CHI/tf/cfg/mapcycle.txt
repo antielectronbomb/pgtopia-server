@@ -78,6 +78,7 @@ ctf_doublecross
 ctf_haarp
 ctf_landfall
 ctf_turbine
+ctf_vikings_final
 koth_acreage_final
 koth_badlands
 koth_brazil
@@ -85,7 +86,7 @@ koth_cascade
 koth_graphite_a14
 koth_harvest_final
 koth_highpass
-// koth_hills (BSP not installed on either server)
+koth_hills
 koth_king
 koth_lakeside_final
 koth_lazarus
@@ -99,7 +100,7 @@ pl_badwater
 pl_barnblitz
 pl_borneo
 pl_cactuscanyon
-// pl_cactuscanyon_rev07a (BSP not installed on either server)
+pl_cactuscanyon_rev07a
 pl_frontier_final
 pl_goldrush
 pl_hoodoo_final
