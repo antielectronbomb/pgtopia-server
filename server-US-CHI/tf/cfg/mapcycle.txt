@@ -71,6 +71,8 @@ cp_sunshine
 cp_vanguard
 cp_well
 cp_yukon_final
+ctf_2fort
+ctf_2fort_invasion
 ctf_barn_fix4
 // ctf_convoy_v2
 // ctf_convoy_v4
@@ -79,6 +81,7 @@ ctf_haarp
 ctf_landfall
 ctf_turbine
 ctf_vikings_final
+ctf_well
 koth_acreage_final
 koth_badlands
 koth_brazil
