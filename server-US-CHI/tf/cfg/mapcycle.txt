@@ -113,7 +113,11 @@ pl_snowycoast
 pl_swiftwater_final1
 pl_thundermountain
 pl_upward
-pl_wutville
+pl_wutville_event
+plr_bananabay
+plr_hightower
+plr_nightfall_final
+plr_pipeline
 tc_hydro
 wacky_races_v2
 
