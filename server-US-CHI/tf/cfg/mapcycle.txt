@@ -108,7 +108,7 @@ pl_frontier_final
 pl_goldrush
 pl_hoodoo_final
 pl_pier
-pl_ranch_b5
+pl_ranch_rc1
 pl_snowycoast
 pl_swiftwater_final1
 pl_thundermountain
