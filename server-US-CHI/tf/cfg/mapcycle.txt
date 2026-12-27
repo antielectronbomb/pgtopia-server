@@ -108,7 +108,8 @@ pl_frontier_final
 pl_goldrush
 pl_hoodoo_final
 pl_pier
-pl_ranch_rc1
+// pl_ranch_rc1
+pl_ranch_b5
 pl_snowycoast
 pl_swiftwater_final1
 pl_thundermountain
@@ -134,7 +135,7 @@ workshop/ctf_badlands.ugc3593576429
 // workshop/ctf_vikings_final.ugc454919847 (unavailable on Steam; use local Vikings BSP)
 workshop/garbage_day.ugc2718239516
 workshop/koth_americana_rc1a.ugc2864231357
-workshop/koth_arctic_b8.ugc460499484
+workshop/koth_arctic_b9.ugc460499484
 workshop/koth_depot_final1.ugc2812400076
 workshop/koth_lighthouse_rc6.ugc459329857
 workshop/koth_lowas_b3.ugc721145233
