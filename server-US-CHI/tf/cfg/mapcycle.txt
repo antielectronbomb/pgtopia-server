@@ -6,6 +6,9 @@
 // plr_hightower_event
 // sd_doomsday_event
 
+// PLAYTEST MAPS
+koth_dustup_a2g
+
 // XMAS 2026 MAPS
 cp_outpost
 pl_permafrost
