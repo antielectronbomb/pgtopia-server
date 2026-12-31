@@ -16,7 +16,7 @@ public Plugin myinfo =
 
 public void OnPluginStart()
 {
-    g_Chance = CreateConVar("sm_gigaquote_chance", "10", "Normal GIGA quoting chance", _, true, 0.0, true, 100.0);
+    g_Chance = CreateConVar("sm_gigaquote_chance", "2", "Normal GIGA quoting chance", _, true, 0.0, true, 100.0);
     g_Duration = CreateConVar("sm_gigaquote_duration", "10", "Guaranteed GIGA quoting duration", _, true, 1.0);
 
     RegAdminCmd("sm_gigaquote", Command_GigaQuote, ADMFLAG_GENERIC);
