@@ -1,0 +1,79 @@
+"Phrases"
+{
+	"AFK_WarnMoveChat"
+	{
+		"#format"	"{1:d}"
+		"en"		"{green}[AFK Manager]{default} You are AFK. Look around within {green}{1}{default} seconds or you will be moved to spectator."
+		"es"		"{green}[AFK Manager]{default} Estás AFK. Mové la cámara en los próximos {green}{1}{default} segundos o vas a ir a espectador."
+		"chi"		"{green}[AFK Manager]{default} 你处于 AFK 状态。请在接下来的 {green}{1}{default} 秒内转动视角，否则将被移至旁观者。"
+		"zho"		"{green}[AFK Manager]{default} 你處於 AFK 狀態。請在接下來的 {green}{1}{default} 秒內轉動視角，否則將被移至旁觀者。"
+		"ru"		"{green}[AFK Manager]{default} Вы бездействуете. Осмотритесь в течение следующих {green}{1}{default} секунд, иначе вы будете переведены в наблюдатели."
+		"pt"		"{green}[AFK Manager]{default} Você está AFK. Olhe ao redor nos próximos {green}{1}{default} segundos ou será movido para o modo espectador."
+		"fr"		"{green}[AFK Manager]{default} Vous êtes AFK. Regardez autour de vous dans les {green}{1}{default} prochaines secondes, sinon vous passerez en mode spectateur."
+		"de"		"{green}[AFK Manager]{default} Du bist AFK. Schau dich innerhalb der nächsten {green}{1}{default} Sekunden um, sonst wirst du in den Zuschauermodus verschoben."
+	}
+
+	"AFK_WarnKickChat"
+	{
+		"#format"	"{1:d}"
+		"en"		"{green}[AFK Manager]{default} You are AFK. Look around within {green}{1}{default} seconds or you will be kicked."
+		"es"		"{green}[AFK Manager]{default} Estás AFK. Mové la cámara en los próximos {green}{1}{default} segundos o vas a ser expulsado."
+		"chi"		"{green}[AFK Manager]{default} 你处于 AFK 状态。请在接下来的 {green}{1}{default} 秒内转动视角，否则将被踢出服务器。"
+		"zho"		"{green}[AFK Manager]{default} 你處於 AFK 狀態。請在接下來的 {green}{1}{default} 秒內轉動視角，否則將被踢出伺服器。"
+		"ru"		"{green}[AFK Manager]{default} Вы бездействуете. Осмотритесь в течение следующих {green}{1}{default} секунд, иначе вы будете исключены с сервера."
+		"pt"		"{green}[AFK Manager]{default} Você está AFK. Olhe ao redor nos próximos {green}{1}{default} segundos ou será expulso do servidor."
+		"fr"		"{green}[AFK Manager]{default} Vous êtes AFK. Regardez autour de vous dans les {green}{1}{default} prochaines secondes, sinon vous serez expulsé."
+		"de"		"{green}[AFK Manager]{default} Du bist AFK. Schau dich innerhalb der nächsten {green}{1}{default} Sekunden um, sonst wirst du gekickt."
+	}
+
+	"AFK_WarnSpawnChat"
+	{
+		"#format"	"{1:d}"
+		"en"		"{green}[AFK Manager]{default} You are AFK in spawn. Look around within {green}{1}{default} seconds or you will be moved to spectator."
+		"es"		"{green}[AFK Manager]{default} Estás AFK en spawn. Mové la cámara en los próximos {green}{1}{default} segundos o vas a ir a espectador."
+		"chi"		"{green}[AFK Manager]{default} 你在出生点处于 AFK 状态。请在接下来的 {green}{1}{default} 秒内转动视角，否则将被移至旁观者。"
+		"zho"		"{green}[AFK Manager]{default} 你在出生點處於 AFK 狀態。請在接下來的 {green}{1}{default} 秒內轉動視角，否則將被移至旁觀者。"
+		"ru"		"{green}[AFK Manager]{default} Вы бездействуете на спавне. Осмотритесь в течение следующих {green}{1}{default} секунд, иначе вы будете переведены в наблюдатели."
+		"pt"		"{green}[AFK Manager]{default} Você está AFK no spawn. Olhe ao redor nos próximos {green}{1}{default} segundos ou será movido para o modo espectador."
+		"fr"		"{green}[AFK Manager]{default} Vous êtes AFK au spawn. Regardez autour de vous dans les {green}{1}{default} prochaines secondes, sinon vous passerez en mode spectateur."
+		"de"		"{green}[AFK Manager]{default} Du bist im Spawn AFK. Schau dich innerhalb der nächsten {green}{1}{default} Sekunden um, sonst wirst du in den Zuschauermodus verschoben."
+	}
+
+	"AFK_MovedAnnounce"
+	{
+		"#format"	"{1:N}"
+		"en"		"{green}[AFK Manager]{default} Player {green}{1}{default} was moved to spectator for being AFK."
+		"es"		"{green}[AFK Manager]{default} El jugador {green}{1}{default} fue movido a espectador por estar AFK."
+		"chi"		"{green}[AFK Manager]{default} 玩家 {green}{1}{default} 因 AFK 被移至旁观者。"
+		"zho"		"{green}[AFK Manager]{default} 玩家 {green}{1}{default} 因 AFK 被移至旁觀者。"
+		"ru"		"{green}[AFK Manager]{default} Игрок {green}{1}{default} был переведен в наблюдатели за бездействие."
+		"pt"		"{green}[AFK Manager]{default} O jogador {green}{1}{default} foi movido para o modo espectador por estar AFK."
+		"fr"		"{green}[AFK Manager]{default} Le joueur {green}{1}{default} est passé en mode spectateur pour inactivité."
+		"de"		"{green}[AFK Manager]{default} Spieler {green}{1}{default} wurde wegen AFK in den Zuschauermodus verschoben."
+	}
+
+	"AFK_KickedAnnounce"
+	{
+		"#format"	"{1:N}"
+		"en"		"{green}[AFK Manager]{default} Player {green}{1}{default} was kicked for being AFK."
+		"es"		"{green}[AFK Manager]{default} El jugador {green}{1}{default} fue expulsado por estar AFK."
+		"chi"		"{green}[AFK Manager]{default} 玩家 {green}{1}{default} 因 AFK 被踢出服务器。"
+		"zho"		"{green}[AFK Manager]{default} 玩家 {green}{1}{default} 因 AFK 被踢出伺服器。"
+		"ru"		"{green}[AFK Manager]{default} Игрок {green}{1}{default} был исключен за бездействие."
+		"pt"		"{green}[AFK Manager]{default} O jogador {green}{1}{default} foi expulso do servidor por estar AFK."
+		"fr"		"{green}[AFK Manager]{default} Le joueur {green}{1}{default} a été expulsé pour inactivité."
+		"de"		"{green}[AFK Manager]{default} Spieler {green}{1}{default} wurde wegen AFK gekickt."
+	}
+
+	"AFK_KickReason"
+	{
+		"en"		"Kicked for being AFK"
+		"es"		"Expulsado por estar AFK"
+		"chi"		"因 AFK 被踢出服务器"
+		"zho"		"因 AFK 被踢出伺服器"
+		"ru"		"Исключен за бездействие"
+		"pt"		"Expulso por estar AFK"
+		"fr"		"Expulsé pour inactivité"
+		"de"		"Wegen AFK gekickt"
+	}
+}
