@@ -7,7 +7,7 @@
 // sd_doomsday_event
 
 // PLAYTEST MAPS
-koth_gigahill_a4
+workshop/koth_overhill_b1.ugc3868125022
 
 // XMAS 2026 MAPS
 cp_outpost
